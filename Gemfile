@@ -8,7 +8,7 @@ gem "actionpack", rails_version
 gem "actionview", rails_version
 gem "activerecord", rails_version
 gem "propshaft"
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.7"
 gem "puma", ">= 5.0"
 
 group :development, :test do
